@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Generated cricket datasets
+data/raw/
+data/processed/
+outputs/
+
+# Database files and backups
+database/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Archives
+*.zip
+*.zst
+
+# Development files
+.vscode/
+.idea/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.log
+.DS_Store
